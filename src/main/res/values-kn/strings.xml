@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">ನಮ್ಮ ಮಿಸ್ತ್ರಿ</string>
+
+    <!-- Tab labels in Kannada -->
+    <string name="tab_calculator">ಲೆಕ್ಕಾಚಾರ</string>
+    <string name="tab_labour">ಕೂಲಿ ದಾಖಲೆ</string>
+    <string name="tab_photos">ಚಿತ್ರಗಳು</string>
+    <string name="tab_rates">ದರಗಳು</string>
+
+    <!-- Labour strings in Kannada -->
+    <string name="fill_required">ಹೆಸರು, ಕೂಲಿ ಮತ್ತು ದಿನಗಳನ್ನು ನಮೂದಿಸಿ</string>
+    <string name="worker_removed">ಕೆಲಸಗಾರನನ್ನು ತೆಗೆದುಹಾಕಲಾಗಿದೆ</string>
+    <string name="days">ದಿನಗಳು</string>
+    <string name="total">ಒಟ್ಟು</string>
+    <string name="advance">ಮುಂಗಡ</string>
+    <string name="balance">ಬಾಕಿ</string>
+    <string name="total_wages">ಒಟ್ಟು ಕೂಲಿ</string>
+</resources>

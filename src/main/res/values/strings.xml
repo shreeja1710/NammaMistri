@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Namma-Mistri</string>
+
+    <!-- Tab labels -->
+    <string name="tab_calculator">Calculator</string>
+    <string name="tab_labour">Labour</string>
+    <string name="tab_photos">Photos</string>
+    <string name="tab_rates">Rates</string>
+
+    <!-- Labour strings -->
+    <string name="fill_required">Enter name, wage and days</string>
+    <string name="worker_removed">Worker removed</string>
+    <string name="days">Days</string>
+    <string name="total">Total</string>
+    <string name="advance">Adv</string>
+    <string name="balance">Bal</string>
+    <string name="total_wages">Total Wages</string>
+</resources>

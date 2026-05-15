@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.NammaMistri" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="colorPrimary">#E65100</item>
+        <item name="colorPrimaryVariant">#BF360C</item>
+        <item name="colorOnPrimary">#FFFFFF</item>
+        <item name="colorSecondary">#FF6D00</item>
+        <item name="colorOnSecondary">#FFFFFF</item>
+        <item name="android:statusBarColor">#BF360C</item>
+        <item name="tabTextColor">#FFCCBC</item>
+        <item name="tabSelectedTextColor">#FFFFFF</item>
+        <item name="tabIndicatorColor">#FFFFFF</item>
+    </style>
+</resources>

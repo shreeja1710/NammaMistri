@@ -1,0 +1,96 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Labour Diary"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#E65100"
+        android:layout_marginBottom="8dp"/>
+
+    <EditText
+        android:id="@+id/etWorkerName"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Worker Name"
+        android:textSize="17sp"
+        android:padding="10dp"
+        android:layout_marginBottom="6dp"
+        android:background="@android:drawable/editbox_background"/>
+
+    <EditText
+        android:id="@+id/etDailyWage"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Daily Wage (₹)"
+        android:inputType="numberDecimal"
+        android:textSize="17sp"
+        android:padding="10dp"
+        android:layout_marginBottom="6dp"
+        android:background="@android:drawable/editbox_background"/>
+
+    <EditText
+        android:id="@+id/etDaysWorked"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Days Worked"
+        android:inputType="numberDecimal"
+        android:textSize="17sp"
+        android:padding="10dp"
+        android:layout_marginBottom="6dp"
+        android:background="@android:drawable/editbox_background"/>
+
+    <EditText
+        android:id="@+id/etAdvance"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:hint="Advance Paid (₹) — optional"
+        android:inputType="numberDecimal"
+        android:textSize="17sp"
+        android:padding="10dp"
+        android:layout_marginBottom="8dp"
+        android:background="@android:drawable/editbox_background"/>
+
+    <Button
+        android:id="@+id/btnAddWorker"
+        android:layout_width="match_parent"
+        android:layout_height="58dp"
+        android:text="ADD WORKER"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:backgroundTint="#E65100"
+        android:textColor="#FFFFFF"/>
+
+    <TextView
+        android:id="@+id/tvTotalWages"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Total Wages: ₹0"
+        android:textSize="17sp"
+        android:textStyle="bold"
+        android:textColor="#BF360C"
+        android:padding="8dp"
+        android:layout_marginTop="6dp"/>
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="(Long-press to remove)"
+        android:textSize="12sp"
+        android:textColor="#888888"/>
+
+    <ListView
+        android:id="@+id/lvWorkers"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#FFCCBC"
+        android:dividerHeight="1dp"/>
+
+</LinearLayout>
